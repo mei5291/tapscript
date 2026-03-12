@@ -129,6 +129,7 @@
 ## 市场与图表
 
 [TradingView](https://www.tradingview.com)  绘制 ETHBTC 比率图、回测与告警  
+[ChartScout](https://chartscout.io)  扫描以太坊比特币交易对图表模式
 [CoinMarketCap](https://coinmarketcap.com)  查看 ETH/BTC 市值与流通数据  
 [CoinGecko](https://www.coingecko.com)  价格、对列表与市场占比  
 [AICoin](https://www.aicoin.com)  K线与深度、中文资讯聚合  
